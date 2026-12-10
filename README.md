@@ -17,14 +17,15 @@ Issues and pull requests are welcome.
 
 ## GitHub catalogue
 
-Updated 4 Dec 2026 (IST). 506 public repos under [github.com/anandvip](https://github.com/anandvip): 482 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
+Updated 10 Dec 2026 (IST). 507 public repos under [github.com/anandvip](https://github.com/anandvip): 483 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
 
 Descriptions come from GitHub; when empty, from the repo's page title or README title (marked), otherwise _no description written_.
 
-### My repos (482)
+### My repos (483)
 
 | Created | Repo | Description |
 |---|---|---|
+| 09 Dec 2026 | [grocery-store](https://github.com/anandvip/grocery-store) ([Monthly grocery bills 2026 – Vipul Anand](https://anandvip.github.io/grocery-store/)) | Monthly grocery bill entry page for Vipul's grocer |
 | 03 Dec 2026 | [mf-learnings](https://github.com/anandvip/mf-learnings) ([MF Learnings](https://anandvip.github.io/mf-learnings/)) | Learnings from fat-tail mutual fund research. Research only; past returns are not a forecast. |
 | 28 Nov 2026 | [subscribeAIorrunlocally](https://github.com/anandvip/subscribeAIorrunlocally) ([AI Subscription Capital, Value & Token Efficiency Ledger](https://anandvip.github.io/subscribeAIorrunlocally/)) | decision point and economics |
 | 28 Nov 2026 | [grokfree](https://github.com/anandvip/grokfree) ([GrokFree — Local AI Agent Setup for Farm Mastery \| Vipul Anand](https://anandvip.github.io/grokfree/)) | Local-first AI agent setup (Grok Build + Ollama on Apple Silicon). No cloud model credits. Farm CCTV & mushroom process mastery path for Vipul Anand / Anand Agro Farms. Step-by-step HTML guide. |
