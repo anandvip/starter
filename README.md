@@ -240,7 +240,7 @@ Descriptions come from GitHub; when empty, from the repo's page title or README 
 | 27 Mar 2025 | [farm-contract-fd](https://github.com/anandvip/farm-contract-fd) | income from farm and fixed deposits |
 | 27 Mar 2025 | [farm-contract](https://github.com/anandvip/farm-contract) | calculate annual monthly half yearly contract income for farmers |
 | 24 Mar 2025 | [fd-tools](https://github.com/anandvip/fd-tools) | fixed deposit tools |
-| 24 Mar 2025 | [fd-manager](https://github.com/anandvip/fd-manager) | fd grid with different banks |
+| 24 Mar 2025 | [fd-manager](https://github.com/anandvip/fd-manager) | investment dashboard: FDs, bonds/NCDs, mutual funds and SWP for Individual and HUF, with maturity credits, card history and a yearly report for the CA (v3 added and repo revisited 13 Dec 2026) |
 | 24 Mar 2025 | [bank-tdsfd](https://github.com/anandvip/bank-tdsfd) | check the required amout permonth and the amount for fd after tds deduction. |
 | 22 Mar 2025 | [fd-compounding](https://github.com/anandvip/fd-compounding) | FD Calculator _(from page title)_ |
 | 22 Mar 2025 | [simulate-fd](https://github.com/anandvip/simulate-fd) | FD Capital & Expense Planner _(from page title)_ |
