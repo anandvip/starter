@@ -108,7 +108,7 @@ Descriptions come from GitHub; when empty, from the repo's page title or README 
 | 29 Apr 2026 | [bhawana](https://github.com/anandvip/bhawana) | Bhawna \| SOC Analyst CV _(from page title)_ |
 | 26 Apr 2026 | [msme](https://github.com/anandvip/msme) | संगम: weekly MSME and agri-market briefs with open data |
 | 26 Apr 2026 | [waterbill-](https://github.com/anandvip/waterbill-) | billing issues |
-| 24 Apr 2026 | [INVESTMENT-PHASE-2](https://github.com/anandvip/INVESTMENT-PHASE-2) ([SWP · First Principles](https://invest.vipulanand.in/swp/), added 13 Dec 2026) | FD Rate Intelligence — India 2026 _(from page title)_. swp/: first-principles study of the Systematic Withdrawal Plan: what it does, history, the Well and Bucket fable, mind-set and duration, place beside FD and NCD |
+| 24 Apr 2026 | [INVESTMENT-PHASE-2](https://github.com/anandvip/INVESTMENT-PHASE-2) ([SWP · First Principles](https://invest.vipulanand.in/swp/), added 13 Dec 2026; [Shivalik SFB · RBI Track Record](https://invest.vipulanand.in/shivalik/), added 14 Dec 2026) | FD Rate Intelligence — India 2026 _(from page title)_. swp/: first-principles study of the Systematic Withdrawal Plan: what it does, history, the Well and Bucket fable, mind-set and duration, place beside FD and NCD. shivalik/: Shivalik Small Finance Bank RBI track record: history, every RBI action since 1997 (no penalty found), capital, bad loans, deposit insurance, ratings |
 | 13 Apr 2026 | [11](https://github.com/anandvip/11) | ekadashi significance ritually |
 | 03 Apr 2026 | [guidelines-](https://github.com/anandvip/guidelines-) | after land sale path carving |
 | 26 Mar 2026 | [lifemap](https://github.com/anandvip/lifemap) | Lifemap · Personal Archaeology _(from page title)_ |
