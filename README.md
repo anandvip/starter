@@ -17,14 +17,15 @@ Issues and pull requests are welcome.
 
 ## GitHub catalogue
 
-Updated 10 Dec 2026 (IST). 507 public repos under [github.com/anandvip](https://github.com/anandvip): 483 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
+Updated 14 Dec 2026 (IST). 508 public repos under [github.com/anandvip](https://github.com/anandvip): 484 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
 
 Descriptions come from GitHub; when empty, from the repo's page title or README title (marked), otherwise _no description written_.
 
-### My repos (483)
+### My repos (484)
 
 | Created | Repo | Description |
 |---|---|---|
+| 14 Dec 2026 | [agritech-space](https://github.com/anandvip/agritech-space) | Sourced brief on Indian farming sustainability trends and infrastructure funding for individual farmers, with a Haryana focus. |
 | 09 Dec 2026 | [grocery-store](https://github.com/anandvip/grocery-store) ([Monthly grocery bills 2026 – Vipul Anand](https://anandvip.github.io/grocery-store/)) | Monthly grocery bill entry page for Vipul's grocer |
 | 03 Dec 2026 | [mf-learnings](https://github.com/anandvip/mf-learnings) ([MF Learnings](https://anandvip.github.io/mf-learnings/)) | Learnings from fat-tail mutual fund research. Research only; past returns are not a forecast. |
 | 28 Nov 2026 | [subscribeAIorrunlocally](https://github.com/anandvip/subscribeAIorrunlocally) ([AI Subscription Capital, Value & Token Efficiency Ledger](https://anandvip.github.io/subscribeAIorrunlocally/)) | decision point and economics |
