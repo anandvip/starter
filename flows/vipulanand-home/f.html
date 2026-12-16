@@ -68,7 +68,7 @@ nav a:hover{color:var(--red)}
 .cover-ill .p1{animation-delay:3.4s}.cover-ill .p2{animation-delay:4.4s}.cover-ill .p3{animation-delay:5.2s}.cover-ill .p4{animation-delay:6s}
 .cover-ill .tip{opacity:0;animation:show .6s 5.9s forwards,breathe2 4s 6.5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 .cover-ill .planned{animation:march 40s linear infinite}
-.cover-ill .plumb{transform-box:view-box;transform-origin:412px 272px;animation:sway 7s ease-in-out infinite alternate}
+.cover-ill .plumb{opacity:0;transform-box:view-box;transform-origin:412px 272px;animation:show .8s 4.8s forwards,sway 7s 4.8s ease-in-out infinite alternate}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes show{to{opacity:1}}
 @keyframes breathe2{to{transform:scale(1.5)}}
@@ -81,7 +81,7 @@ nav a:hover{color:var(--red)}
   html{scroll-behavior:auto}
   .cover-ill *,.cue i{animation:none!important}
   .cover-ill .build,.cover-ill .piece{stroke-dashoffset:0}
-  .cover-ill .tip{opacity:1}
+  .cover-ill .tip,.cover-ill .plumb{opacity:1}
   .motion{display:none}
 }
 
