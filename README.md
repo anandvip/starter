@@ -1,0 +1,1 @@
+| 20 Dec 2026 | [vipul-log](https://github.com/anandvip/vipul-log) ([Choice maps and daily return log](https://valog.vipulanand.in/)) | Choice maps and daily return log for discipline and responsibility. Public for now. Live at [valog.vipulanand.in](https://valog.vipulanand.in/) |
