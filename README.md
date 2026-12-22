@@ -59,7 +59,7 @@ Descriptions come from GitHub; when empty, from the repo's page title or README 
 | 05 Sep 2026 | [leh](https://github.com/anandvip/leh) | Route Card — Ladakh, 10 October _(from page title)_ |
 | 30 Aug 2026 | [fuel](https://github.com/anandvip/fuel) | Garage Log — Fuel & Maintenance Tracker \| Vagraphics _(from page title)_ |
 | 29 Aug 2026 | [hpn](https://github.com/anandvip/hpn) | haryana polytechnic batch 1988 1989 batch mates |
-| 25 Aug 2026 | [huf](https://github.com/anandvip/huf) | HUF Deed Suite — Declaration, Corpus, Acceptance & Succession _(from page title)_ |
+| 25 Aug 2026 | [huf](https://github.com/anandvip/huf) ([CA Pre-Meeting Working Notes](https://huf.vipulanand.in/responses/), added 22 Dec 2026) | HUF Deed Suite — Declaration, Corpus, Acceptance & Succession _(from page title)_. responses/: CA pre-meeting working notes on the 15 CA table questions, with status, CA response and a decision log saved in the browser. Made by Gemini. |
 | 15 Aug 2026 | [Still](https://github.com/anandvip/Still) | _no description written_ |
 | 15 Aug 2026 | [busa](https://github.com/anandvip/busa) | pradeep's new baby |
 | 15 Aug 2026 | [sunny](https://github.com/anandvip/sunny) | container office @ 2lacs |
