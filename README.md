@@ -17,16 +17,15 @@ Issues and pull requests are welcome.
 
 ## GitHub catalogue
 
-Updated 22 Dec 2026 (IST). 511 public repos under [github.com/anandvip](https://github.com/anandvip): 487 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
+Updated 22 Dec 2026 (IST). 510 public repos under [github.com/anandvip](https://github.com/anandvip): 486 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
 
 Descriptions come from GitHub; when empty, from the repo's page title or README title (marked), otherwise _no description written_.
 
-### My repos (487)
+### My repos (486)
 
 | Created | Repo | Description |
 |---|---|---|
 | 20 Dec 2026 | [vipul-log](https://github.com/anandvip/vipul-log) ([Choice Maps & Key Learnings \| Vipul Anand](https://valog.vipulanand.in/)) | Choice maps and daily return log for discipline and responsibility. Public for now. Live at [valog.vipulanand.in](https://valog.vipulanand.in/) |
-| 19 Dec 2026 | [neighbourhood](https://github.com/anandvip/neighbourhood) ([Conflicts — Perspective, Awareness & Amicable Resolution \| vipulanand.in](https://conflicts.vipulanand.in/)) | Ground rules for neighbourhood coexistence, including rooftop renovation dispute resolution between VA and VP. Live at [conflicts.vipulanand.in](https://conflicts.vipulanand.in/) |
 | 16 Dec 2026 | [yearlog2](https://github.com/anandvip/yearlog2) ([YearLog - Personal Memory Companion](https://anandvip.github.io/yearlog2/)) | YearLog 2 - plain HTML5 redo of YearLog (testing) |
 | 14 Dec 2026 | [agritech-space](https://github.com/anandvip/agritech-space) ([Indian farm schemes and trends, fact-checked](https://anandvip.github.io/agritech-space/)) | Sourced brief on Indian farming sustainability trends and infrastructure funding for individual farmers, with a Haryana focus. |
 | 09 Dec 2026 | [grocery-store](https://github.com/anandvip/grocery-store) ([Monthly grocery bills 2026 – Vipul Anand](https://anandvip.github.io/grocery-store/)) | Monthly grocery bill entry page for Vipul's grocer |
