@@ -260,7 +260,7 @@ Descriptions come from GitHub; when empty, from the repo's page title or README 
 | 28 Feb 2025 | [landsale-data](https://github.com/anandvip/landsale-data) | Creator Monitor - भूमि खरीद कैलकुलेटर 2025 _(from page title)_ |
 | 28 Feb 2025 | [landsale](https://github.com/anandvip/landsale) | भूमि खरीद कैलकुलेटर 2025 _(from page title)_ |
 | 28 Feb 2025 | [detachment](https://github.com/anandvip/detachment) | Cultivating Detachment - Addressing Avirati _(from page title)_ |
-| 27 Feb 2025 | [obstacles](https://github.com/anandvip/obstacles) | Yoga Obstacles: Scope, Effects, and Solutions _(from page title)_ |
+| 27 Feb 2025 | [obstacles](https://github.com/anandvip/obstacles) ([9.vipulanand.in](https://9.vipulanand.in/)) | Yoga Obstacles: Scope, Effects, and Solutions _(from page title)_ |
 | 23 Feb 2025 | [fuel-cost](https://github.com/anandvip/fuel-cost) | Trip Fuel Cost Calculator _(from page title)_ |
 | 23 Feb 2025 | [Trip-cost-](https://github.com/anandvip/Trip-cost-) | Fuel calculator |
 | 21 Feb 2025 | [112ways](https://github.com/anandvip/112ways) | 112 Ways to Attain Bliss |
