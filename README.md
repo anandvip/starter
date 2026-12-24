@@ -263,7 +263,7 @@ Descriptions come from GitHub; when empty, from the repo's page title or README 
 | 27 Feb 2025 | [obstacles](https://github.com/anandvip/obstacles) ([9.vipulanand.in](https://9.vipulanand.in/), remade and [revisited](https://9.vipulanand.in/revisit/2026-12-24/) 24 Dec 2026) | What comes between: the nine obstacles of Yoga Sutra 1.30 as a practice to use. Notice what is here, name it, and let it pass in front of the light. In English and Hindi, with all nine set out for study. |
 | 23 Feb 2025 | [fuel-cost](https://github.com/anandvip/fuel-cost) | Trip Fuel Cost Calculator _(from page title)_ |
 | 23 Feb 2025 | [Trip-cost-](https://github.com/anandvip/Trip-cost-) | Fuel calculator |
-| 21 Feb 2025 | [112ways](https://github.com/anandvip/112ways) | 112 Ways to Attain Bliss |
+| 21 Feb 2025 | [112ways](https://github.com/anandvip/112ways) ([112.vipulanand.in](https://112.vipulanand.in/), remade 24 Dec 2026) | One sky, 112 openings: 112 practices for ordinary moments, as openings in one stone jali with a single sky behind them. Come close to one, sit, and notice when the wall returns. In English and Hindi, with all 112 set out for study. |
 | 13 Feb 2025 | [fdcalc](https://github.com/anandvip/fdcalc) | FD Calculator with History _(from page title)_ |
 | 22 Jan 2025 | [swp_1](https://github.com/anandvip/swp_1) | Risk Preferences Post _(from page title)_ |
 | 18 Jan 2025 | [dev](https://github.com/anandvip/dev) | _no description written_ |
