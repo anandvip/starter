@@ -17,14 +17,15 @@ Issues and pull requests are welcome.
 
 ## GitHub catalogue
 
-Updated 24 Dec 2026 (IST). 510 public repos under [github.com/anandvip](https://github.com/anandvip): 486 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
+Updated 26 Dec 2026 (IST). 511 public repos under [github.com/anandvip](https://github.com/anandvip): 487 my own, 24 forked. Sorted latest first. Browse and search it on the page: [anandvip.github.io/starter](https://anandvip.github.io/starter/#catalogue).
 
 Descriptions come from GitHub; when empty, from the repo's page title or README title (marked), otherwise _no description written_.
 
-### My repos (486)
+### My repos (487)
 
 | Created | Repo | Description |
 |---|---|---|
+| 26 Dec 2026 | [indianoil](https://github.com/anandvip/indianoil) ([IndianOil Petrol Pump Business Partner Guide (26 Dec 2026)](https://anandvip.github.io/indianoil/)) | IndianOil Petrol Pump Business Partner Guide: running a non-fuel stall or kiosk at an IndianOil pump. |
 | 20 Dec 2026 | [vipul-log](https://github.com/anandvip/vipul-log) ([Choice Maps & Key Learnings \| Vipul Anand](https://valog.vipulanand.in/)) | Choice maps and daily return log for discipline and responsibility. Public for now. Live at [valog.vipulanand.in](https://valog.vipulanand.in/) |
 | 16 Dec 2026 | [yearlog2](https://github.com/anandvip/yearlog2) ([YearLog - Personal Memory Companion](https://anandvip.github.io/yearlog2/)) | YearLog 2 - plain HTML5 redo of YearLog (testing) |
 | 14 Dec 2026 | [agritech-space](https://github.com/anandvip/agritech-space) ([Indian farm schemes and trends, fact-checked](https://anandvip.github.io/agritech-space/)) | Sourced brief on Indian farming sustainability trends and infrastructure funding for individual farmers, with a Haryana focus. |
